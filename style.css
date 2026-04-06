@@ -1,0 +1,234 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  scroll-behavior: smooth;
+}
+
+body {
+  background: #f4f7fb;
+  color: #222;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: #0f172a;
+  color: white;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+.logo {
+  font-size: 28px;
+  font-weight: bold;
+  color: #38bdf8;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin-left: 25px;
+  font-size: 17px;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #38bdf8;
+}
+
+/* Hero */
+.hero {
+  min-height: 90vh;
+  background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)),
+              url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee") center/cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 40px;
+}
+
+.hero-content {
+  max-width: 750px;
+  color: white;
+}
+
+.hero-content h1 {
+  font-size: 52px;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: #38bdf8;
+  color: white;
+  text-decoration: none;
+  border-radius: 10px;
+  font-size: 18px;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #0ea5e9;
+  transform: translateY(-3px);
+}
+
+/* Country Cards */
+.countries-section {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.countries-section h2 {
+  font-size: 36px;
+  margin-bottom: 35px;
+  color: #0f172a;
+}
+
+.country-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 25px;
+}
+
+.country-card {
+  background: white;
+  border-radius: 18px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #222;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  transition: 0.3s;
+}
+
+.country-card:hover {
+  transform: translateY(-8px);
+}
+
+.country-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.country-card h3 {
+  font-size: 24px;
+  margin: 15px 0 10px;
+}
+
+.country-card p {
+  padding: 0 15px 20px;
+  color: #555;
+}
+
+/* Details Section */
+.details-section {
+  padding: 40px 8% 70px;
+}
+
+.country-details {
+  margin-bottom: 60px;
+}
+
+.country-details h2 {
+  font-size: 34px;
+  margin-bottom: 25px;
+  color: #0f172a;
+  border-left: 6px solid #38bdf8;
+  padding-left: 12px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 20px;
+}
+
+.info-box {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.07);
+  transition: 0.3s;
+}
+
+.info-box:hover {
+  transform: scale(1.03);
+}
+
+.info-box h3 {
+  color: #0284c7;
+  margin-bottom: 15px;
+  font-size: 22px;
+}
+
+.info-box ul {
+  padding-left: 20px;
+}
+
+.info-box ul li {
+  margin-bottom: 10px;
+  color: #444;
+}
+
+/* About */
+.about {
+  background: #e0f2fe;
+  padding: 60px 8%;
+  text-align: center;
+}
+
+.about h2 {
+  font-size: 34px;
+  margin-bottom: 20px;
+  color: #0f172a;
+}
+
+.about p {
+  max-width: 850px;
+  margin: auto;
+  font-size: 18px;
+  color: #334155;
+}
+
+/* Footer */
+.footer {
+  background: #0f172a;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  font-size: 16px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav a {
+    margin: 0 10px;
+  }
+
+  .hero-content h1 {
+    font-size: 36px;
+  }
+
+  .hero-content p {
+    font-size: 17px;
+  }
+}
